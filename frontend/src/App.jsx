@@ -4,7 +4,7 @@ import { Printer, Recycle, Droplets, Zap, Leaf, TrendingUp, Settings, Play, Paus
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area, BarChart, Bar } from 'recharts'
 import axios from 'axios'
 
-const API_URL = 'http://localhost:8006'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8006'
 
 function App() {
   const [printJobs, setPrintJobs] = useState([])

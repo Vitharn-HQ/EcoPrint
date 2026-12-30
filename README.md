@@ -1,5 +1,8 @@
 # 🖨️ EcoPrint
 
+> **Research prototype — not production ready.** Fixture print jobs/materials and simulated optimization; no printer/material analyzer, real optimization or verified savings. Demonstration only; not a production service. Original feature descriptions below are aspirations rather than verified capabilities. See [audit notes](docs/AUDIT-2026-12-30.md).
+
+
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.109-green.svg)
 ![React](https://img.shields.io/badge/React-18.2-cyan.svg)
